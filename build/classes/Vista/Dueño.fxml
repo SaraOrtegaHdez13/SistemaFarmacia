@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="547.0" prefWidth="613.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.DueñoController">
+   <children>
+      <Pane layoutY="-7.0" prefHeight="610.0" prefWidth="647.0" style="-fx-background-color: #bbbbbb;">
+         <children>
+            <Pane prefHeight="118.0" prefWidth="647.0" style="-fx-background-color: #284031;">
+               <children>
+                  <Label layoutX="254.0" layoutY="41.0" style="-fx-font-weight: bold; -fx-text-fill: white;" text="FARMACIAWR" textFill="WHITE">
+                     <font>
+                        <Font name="Bauhaus 93" size="36.0" />
+                     </font>
+                     <effect>
+                        <DropShadow />
+                     </effect>
+                  </Label>
+                  <ImageView fitHeight="89.0" fitWidth="96.0" layoutX="149.0" layoutY="18.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/Dinosaurio.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </Pane>
+            <Label layoutX="61.0" layoutY="131.0" text="BIENVENIDO/A">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="61.0" layoutY="152.0" text="¿Qué desea hacer?">
+               <font>
+                  <Font name="Gill Sans MT Italic" size="18.0" />
+               </font>
+            </Label>
+            <Button fx:id="btnAdministracionDeUsuarios" alignment="CENTER" contentDisplay="TOP" layoutX="61.0" layoutY="203.0" mnemonicParsing="false" onAction="#administracionDeUsuarios" prefHeight="150.0" prefWidth="147.0" style="-fx-border-radius: 50; -fx-background-radius: 10; -fx-background-color: #ffffff; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 5, 5);" text="ADMINISTRACIÓN DE USUARIOS" textAlignment="CENTER" wrapText="true">
+               <graphic>
+                  <ImageView fitHeight="111.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/AltaDeUsuarios.PNG" />
+                     </image>
+                  </ImageView>
+               </graphic>
+               <font>
+                  <Font name="Gill Sans MT Bold" size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnAdminProductos" alignment="CENTER" contentDisplay="TOP" layoutX="246.0" layoutY="203.0" mnemonicParsing="false" onAction="#abrirRegistroProductos" prefHeight="150.0" prefWidth="147.0" style="-fx-border-radius: 50; -fx-background-radius: 10; -fx-background-color: #ffffff; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 5, 5);" text="ADMINISTRACIÓN DE PRODUCTOS" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="10.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="111.0" fitWidth="134.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/Inventario.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button fx:id="btnImprimirInventario" alignment="CENTER" contentDisplay="TOP" layoutX="61.0" layoutY="376.0" mnemonicParsing="false" onAction="#imprimirInventario" prefHeight="140.0" prefWidth="147.0" style="-fx-border-radius: 50; -fx-background-radius: 10; -fx-background-color: #ffffff; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 5, 5);" text="IMPRIMIR INVENTARIO" textAlignment="CENTER">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="10.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="113.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/Imprimir.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button alignment="CENTER" contentDisplay="TOP" layoutX="431.0" layoutY="376.0" mnemonicParsing="false" prefHeight="140.0" prefWidth="147.0" style="-fx-border-radius: 50; -fx-background-radius: 10; -fx-background-color: #ffffff; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 5, 5);" text="REVISAR VENTAS" textAlignment="CENTER">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="10.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="125.0" fitWidth="112.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/RevisarVentas.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button alignment="CENTER" contentDisplay="TOP" layoutX="431.0" layoutY="203.0" mnemonicParsing="false" prefHeight="150.0" prefWidth="147.0" style="-fx-border-radius: 50; -fx-background-radius: 10; -fx-background-color: #ffffff; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 5, 5);" text="HISTORIAL DE OPERACIONES" textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="10.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="140.0" fitWidth="113.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/HistorialOperaciones.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button fx:id="btnSalir" alignment="CENTER" layoutX="536.0" layoutY="550.0" mnemonicParsing="false" onAction="#salir" prefHeight="40.0" prefWidth="84.0" style="-fx-border-radius: 50; -fx-background-radius: 10; -fx-background-color: #ffffff; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 5, 5);" text="SALIR">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="16.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnVerInventario" alignment="CENTER" contentDisplay="TOP" layoutX="246.0" layoutY="376.0" mnemonicParsing="false" onAction="#verInventario" prefHeight="140.0" prefWidth="147.0" style="-fx-border-radius: 50; -fx-background-radius: 10; -fx-background-color: #ffffff; -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 5, 5);" text="VER INVENTARIO" textAlignment="CENTER">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="10.0" />
+               </font>
+               <graphic>
+                  <ImageView fitHeight="118.0" fitWidth="118.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/VerInventario.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>

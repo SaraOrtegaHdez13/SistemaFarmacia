@@ -1,0 +1,13 @@
+.fondoPane{
+	-fx-background-image: url("/images/fondoPane.jpg");
+	-fx-background-size: cover;
+	-fx-background-position: center;
+	-fx-background-repeat: no-repeat;
+}
+
+.fondoLogin{
+	-fx-background-image: url("/images/fondoLogin.jpg");
+	-fx-background-size: cover;
+	-fx-background-position: center;
+	-fx-background-repeat: no-repeat;
+}

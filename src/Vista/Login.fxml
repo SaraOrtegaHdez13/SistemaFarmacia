@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" fx:id="fondoLogin" prefHeight="596.0" prefWidth="470.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.LoginController">
+   <children>
+      <AnchorPane layoutX="46.0" layoutY="159.0" prefHeight="402.0" prefWidth="378.0" style="-fx-background-color: #ffffff; -fx-background-radius: 20;">
+         <children>
+            <ImageView fitHeight="124.0" fitWidth="123.0" layoutX="128.0" layoutY="-61.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/Dinosaurio.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="106.0" layoutY="77.0" text="INICIO DE SESIÓN" textAlignment="CENTER">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="18.0" />
+               </font>
+            </Label>
+            <StackPane layoutX="90.0" layoutY="121.0" prefHeight="51.0" prefWidth="200.0">
+               <children>
+                  <TextField fx:id="txtId" mouseTransparent="true" prefHeight="33.0" prefWidth="200.0" promptText="ID" styleClass="textFieldLogin" stylesheets="@../CSS/estilos.css">
+                     <font>
+                        <Font name="Gill Sans MT" size="14.0" />
+                     </font>
+                  </TextField>
+                  <ImageView fitHeight="18.0" fitWidth="18.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true" StackPane.alignment="CENTER_LEFT">
+                     <image>
+                        <Image url="@../images/ID.png" />
+                     </image>
+                     <StackPane.margin>
+                        <Insets left="10.0" />
+                     </StackPane.margin>
+                  </ImageView>
+               </children>
+            </StackPane>
+            <StackPane layoutX="89.0" layoutY="192.0" prefHeight="51.0" prefWidth="200.0">
+               <children>
+                  <PasswordField fx:id="txtPassword" mouseTransparent="true" prefHeight="33.0" prefWidth="191.0" promptText="Contraseña" styleClass="textFieldLogin" stylesheets="@../CSS/estilos.css">
+                     <font>
+                        <Font name="Gill Sans MT" size="14.0" />
+                     </font>
+                  </PasswordField>
+                  <ImageView fitHeight="18.0" fitWidth="18.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true" StackPane.alignment="CENTER_LEFT">
+                     <image>
+                        <Image url="@../images/Contraseña.png" />
+                     </image>
+                     <StackPane.margin>
+                        <Insets left="10.0" />
+                     </StackPane.margin>
+                  </ImageView>
+               </children>
+            </StackPane>
+            <Button layoutX="127.0" layoutY="271.0" mnemonicParsing="false" onAction="#login" prefHeight="41.0" prefWidth="123.0" styleClass="btnLogin" stylesheets="@../CSS/estilos.css" text="INGRESAR" textFill="WHITE">
+               <font>
+                  <Font name="Gill Sans MT Bold" size="14.0" />
+               </font>
+            </Button>
+         </children></AnchorPane>
+      <AnchorPane layoutY="-25.0" prefHeight="106.0" prefWidth="470.0" style="-fx-background-color: #284031;">
+         <children>
+            <Label fx:id="tituloLogin" layoutX="127.0" layoutY="44.0" style="-fx-font-weight: bold; -fx-text-fill: white;" text="FARMACIAWR" textFill="WHITE">
+               <font>
+                  <Font name="Bauhaus 93" size="35.0" />
+               </font>
+               <effect>
+                  <DropShadow />
+               </effect>
+            </Label>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

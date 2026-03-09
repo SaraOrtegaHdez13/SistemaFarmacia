@@ -1,0 +1,40 @@
+.text-field:focused{
+	-fx-border-color: #2E8B57;
+	-fx-border-width: 2;
+}
+
+.textFieldLogin{
+	-fx-background-radius: 25;
+	-fx-border-radius: 25;
+	-fx-background-color: #F8F9FA;
+	-fx-border-color: #D0D0D0;
+	-fx-border-width: 1;
+	-fx-padding: 10 15 10 45;
+	-fx-prompt-text-fill: #9E9E9E;
+	-fx-font-size: 14px;
+}
+
+.btnLogin{
+	-fx-text-fill: white;
+	-fx-background-color: linear-gradient(to right,  #284031, #64765c);
+	-fx-font-size: 14px;
+	-fx-font-weight: bold;
+	-fx-background-radius: 25;
+	-fx-cursor: hand;
+	-fx-padding: 10 25 10 25;
+	-fx-background-insets: 0;
+	-fx-border-insets: 0;
+	-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0.3, 0, 4);
+}
+
+.btnLogin:hover{
+	-fx-background-color: linear-gradient(to right, #355545, #7f9176);
+	-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 15, 0.4, 0, 6);
+}
+
+
+.btnLogin:pressed {
+	-fx-scale-x: 0.97;
+	-fx-scale-y:0.97;
+}
+
